@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LSX Consulting | Finance Transformation &amp; PMO Leadership</title>
+  <meta name="description" content="LSX Consulting helps CFOs, CTOs and PE-backed companies transform ERP, EPM and Treasury systems, processes and teams.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --ink: #1a1a1a;
+      --gray: #6b6b6b;
+      --line: #e2e2e2;
+      --paper: #ffffff;
+      --mist: #f5f5f3;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.65; font-weight: 300; }
+    a { color: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+    /* Nav */
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+    nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; letter-spacing: 0.06em; text-decoration: none; }
+    .logo span { font-family: var(--sans); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.32em; margin-left: 8px; vertical-align: middle; }
+    nav ul { display: flex; gap: 32px; list-style: none; }
+    nav ul a { text-decoration: none; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; }
+    nav ul a:hover { border-bottom: 1px solid var(--black); }
+    .nav-cta { border: 1px solid var(--black); padding: 9px 18px; }
+    .nav-cta:hover { background: var(--black); color: var(--paper); border-bottom: 1px solid var(--black) !important; }
+
+    /* Hero */
+    .hero { background: var(--black); color: var(--paper); padding: 140px 0 120px; }
+    .eyebrow { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: #a8a8a8; margin-bottom: 28px; }
+    .hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 5.5vw, 4.4rem); line-height: 1.08; max-width: 880px; }
+    .hero p { max-width: 620px; margin-top: 30px; font-size: 1.12rem; color: #cfcfcf; }
+    .btn { display: inline-block; margin-top: 44px; padding: 16px 34px; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; text-decoration: none; border: 1px solid var(--paper); transition: all .2s; }
+    .btn:hover { background: var(--paper); color: var(--black); }
+    .btn-dark { border-color: var(--black); background: var(--black); color: var(--paper); cursor: pointer; font-family: var(--sans); }
+    .btn-dark:hover { background: var(--paper); color: var(--black); }
+
+    /* Sections */
+    section { padding: 110px 0; }
+    .section-head { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; margin-bottom: 64px; }
+    .section-head .eyebrow { color: var(--gray); margin: 0; padding-top: 12px; }
+    h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.15; }
+    .lede { margin-top: 18px; color: var(--gray); font-size: 1.05rem; max-width: 640px; }
+
+    /* Services */
+    .services { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--black); }
+    .service { padding: 44px 40px 48px 0; border-bottom: 1px solid var(--line); }
+    .service:nth-child(even) { padding: 44px 0 48px 40px; border-left: 1px solid var(--line); }
+    .service .num { font-family: var(--serif); font-size: 1.1rem; color: var(--gray); }
+    .service h3 { font-family: var(--serif); font-weight: 600; font-size: 1.65rem; margin: 10px 0 14px; }
+    .service p { color: #444; }
+    .service ul { margin-top: 16px; padding-left: 18px; color: #444; font-size: 0.95rem; }
+
+    /* Approach band */
+    .band { background: var(--mist); }
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .pillar h4 { font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; margin-bottom: 12px; }
+    .pillar p { color: #444; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; }
+    .stats { border-top: 1px solid var(--black); }
+    .stat { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .stat strong { display: block; font-family: var(--serif); font-size: 2.3rem; font-weight: 500; line-height: 1.1; }
+    .stat span { font-size: 0.85rem; color: var(--gray); }
+    .about-body p { margin-bottom: 20px; font-size: 1.05rem; }
+    .about-body .creds { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--gray); }
+
+    /* Testimonials */
+    .testimonials { background: var(--black); color: var(--paper); }
+    .testimonials .eyebrow { color: #a8a8a8; }
+    blockquote { font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.35; max-width: 900px; }
+    .quote-by { margin-top: 26px; font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; color: #a8a8a8; }
+
+    /* Contact */
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .full { grid-column: 1 / -1; }
+    label { display: block; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; margin-bottom: 8px; }
+    input, select, textarea { width: 100%; padding: 14px 0; border: none; border-bottom: 1px solid #bdbdbd; font-family: var(--sans); font-size: 1rem; font-weight: 300; background: transparent; color: var(--ink); border-radius: 0; }
+    input:focus, select:focus, textarea:focus { outline: none; border-bottom-color: var(--black); }
+    textarea { resize: vertical; min-height: 120px; }
+    .form-note { font-size: 0.85rem; color: var(--gray); margin-top: 8px; }
+    #form-status { font-size: 0.95rem; margin-top: 6px; }
+
+    footer { border-top: 1px solid var(--line); padding: 40px 0; font-size: 0.82rem; color: var(--gray); }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--black); }
+
+    @media (max-width: 820px) {
+      nav ul li:not(:last-child) { display: none; }
+      .section-head, .about-grid, .pillars { grid-template-columns: 1fr; gap: 24px; }
+      .services { grid-template-columns: 1fr; }
+      .service, .service:nth-child(even) { padding: 36px 0; border-left: none; }
+      form { grid-template-columns: 1fr; }
+      .hero { padding: 100px 0 90px; }
+      section { padding: 80px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo">LSX<span>CONSULTING</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" class="nav-cta">Start a conversation</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Finance Transformation &middot; PMO Leadership</p>
+      <h1>Finance systems that close faster, report cleaner and scale with the business.</h1>
+      <p>LSX Consulting partners with CFOs, CTOs and private-equity-backed companies to transform ERP, EPM and Treasury functions, bringing the systems, the process and the people along together.</p>
+      <a href="#contact" class="btn">Start a conversation</a>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <div>
+          <h2>Transformation across systems, process and people.</h2>
+          <p class="lede">Engagements are scoped to where you are: a stalled implementation, a post-acquisition integration, or a finance function that has outgrown its tools.</p>
+        </div>
+      </div>
+      <div class="services">
+        <div class="service">
+          <div class="num">01</div>
+          <h3>ERP Transformation</h3>
+          <p>Selection, implementation, optimization and rescue of cloud ERP platforms, including Oracle Fusion, SAP, Sage Intacct and the move up from QuickBooks.</p>
+          <ul>
+            <li>Roadmaps and vendor &amp; partner management</li>
+            <li>Process redesign for close, AP and reporting</li>
+            <li>M&amp;A integration into the core ERP</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="num">02</div>
+          <h3>EPM &amp; FP&amp;A</h3>
+          <p>Enterprise performance management that gives finance leaders a single, trusted view of plan versus actuals.</p>
+          <ul>
+            <li>Oracle EPM implementation and optimization</li>
+            <li>Investor and board reporting</li>
+            <li>Faster, cleaner audit cycles</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="num">03</div>
+          <h3>Treasury Transformation</h3>
+          <p>Visibility and control over cash, payments and liquidity, built on systems and processes that keep pace with growth.</p>
+          <ul>
+            <li>Treasury systems and workflow design</li>
+            <li>Cash controls and payment processes</li>
+            <li>Data governance across AFT</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="num">04</div>
+          <h3>PMO &amp; Change Leadership</h3>
+          <p>A PMO that turns transformation goals into prioritized, delivered work, with stakeholders aligned at every step.</p>
+          <ul>
+            <li>PMO stand-up and portfolio prioritization</li>
+            <li>Discovery and stakeholder listening sessions</li>
+            <li>Value-creation plans with PE sponsors</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Approach</p>
+        <h2>Technology changes fast. People make it stick.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <h4>Listen first</h4>
+          <p>Every engagement starts with structured discovery, capturing how your team describes its challenges in its own words before anyone proposes a fix.</p>
+        </div>
+        <div class="pillar">
+          <h4>Prioritize relentlessly</h4>
+          <p>Big problems are broken into work small enough to deliver, so the team sees concrete change in weeks, not quarters.</p>
+        </div>
+        <div class="pillar">
+          <h4>Build for adoption</h4>
+          <p>Systems succeed when the people using them trust them. Change management is built into the plan, not bolted on at the end.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>Louisa Samuels, Founder &amp; Principal</h2>
+      </div>
+      <div class="about-grid">
+        <div class="stats">
+          <div class="stat"><strong>15+</strong><span>Years in finance and accounting transformation</span></div>
+          <div class="stat"><strong>60%</strong><span>Reduction in third-party consulting spend at Greenbacker</span></div>
+          <div class="stat"><strong>8 yrs</strong><span>Partnering with PE- and VC-backed companies</span></div>
+        </div>
+        <div class="about-body">
+          <p>Louisa began her career as a staff accountant and has spent the past fifteen-plus years leading finance and systems transformation for growing, investor-backed organizations.</p>
+          <p>As Director of PMO at Greenbacker, a multibillion-dollar renewable energy investment manager, she optimized Oracle Fusion Cloud ERP after the company's move from QuickBooks, implemented Oracle EPM, and integrated acquisitions into the ERP and EPM environment. By sourcing cost-effective implementation partners and putting procedures in place to streamline their work, she cut consulting spend by 60%.</p>
+          <p>Most recently, she led the PMO for the Accounting, Finance and Treasury function of a PE-backed renewable energy company, working directly with the private equity owner on board materials and value-creation plans, and driving projects that improved investor reporting and shortened audit cycles. Earlier, she led SAP transformation work at Compass Group North America.</p>
+          <p class="creds">MIT Professional Education &mdash; Leadership for the AI Age &nbsp;&middot;&nbsp; Oracle Fusion, Oracle EPM, SAP, Sage Intacct</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials: hidden until a real, approved testimonial is added.
+       To publish: replace the quote and name below, then delete the word "hidden" from the <section> tag. -->
+  <section class="testimonials" id="testimonials" hidden>
+    <div class="wrap">
+      <p class="eyebrow">What clients say</p>
+      <blockquote>&ldquo;PASTE TESTIMONIAL TEXT HERE&rdquo;</blockquote>
+      <p class="quote-by">NAME &middot; TITLE, COMPANY</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <div>
+          <h2>Let's talk about your finance transformation.</h2>
+          <p class="lede">Tell me a little about where you are today. I'll reply within one business day.</p>
+        </div>
+      </div>
+      <!-- Replace YOUR_FORM_ID with the ID from Formspree (formspree.io) -->
+      <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div><label for="name">Name</label><input id="name" name="name" type="text" required autocomplete="name"></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization"></div>
+        <div><label for="role">Your role</label><input id="role" name="role" type="text" placeholder="e.g. CFO, Operating Partner"></div>
+        <div class="full">
+          <label for="topic">I'm interested in</label>
+          <select id="topic" name="topic">
+            <option>ERP transformation</option>
+            <option>EPM &amp; FP&amp;A</option>
+            <option>Treasury transformation</option>
+            <option>PMO &amp; change leadership</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="full"><label for="message">How can I help?</label><textarea id="message" name="message" required></textarea></div>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="full">
+          <button type="submit" class="btn btn-dark" style="margin-top:8px;">Send inquiry</button>
+          <p id="form-status" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr"></span> LSX Consulting LLC</span>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
+      if (res.ok) { form.reset(); status.textContent = 'Thank you. Your message has been sent, and I\'ll be in touch shortly.'; }
+      else { status.textContent = 'Something went wrong. Please try again in a moment.'; }
+    } catch (err) { status.textContent = 'Something went wrong. Please try again in a moment.'; }
+  });
+</script>
+</body>
+</html>
