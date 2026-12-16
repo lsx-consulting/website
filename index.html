@@ -57,6 +57,7 @@
     .services { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--black); }
     .service { padding: 44px 40px 48px 0; border-bottom: 1px solid var(--line); }
     .service:nth-child(even) { padding: 44px 0 48px 40px; border-left: 1px solid var(--line); }
+    .service:last-child:nth-child(odd) { grid-column: 1 / -1; padding-right: 0; }
     .service .num { font-family: var(--serif); font-size: 1.1rem; color: var(--gray); }
     .service h3 { font-family: var(--serif); font-weight: 600; font-size: 1.65rem; margin: 10px 0 14px; }
     .service p { color: #444; }
@@ -171,7 +172,7 @@
           <ul>
             <li>Treasury systems and workflow design</li>
             <li>Cash controls and payment processes</li>
-            <li>Data governance across AFT</li>
+            <li>Cash forecasting and liquidity reporting</li>
           </ul>
         </div>
         <div class="service">
@@ -182,6 +183,16 @@
             <li>PMO stand-up and portfolio prioritization</li>
             <li>Discovery and stakeholder listening sessions</li>
             <li>Value-creation plans with PE sponsors</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="num">05</div>
+          <h3>Data Governance</h3>
+          <p>Trusted, well-owned financial data that leadership, auditors and investors can rely on, with clear standards for how it is defined, managed and reported.</p>
+          <ul>
+            <li>Data governance committees, ownership and stewardship</li>
+            <li>Master data and reporting standards across entities and systems</li>
+            <li>Data quality controls that support close, audit and investor reporting</li>
           </ul>
         </div>
       </div>
@@ -269,6 +280,7 @@
             <option>EPM &amp; FP&amp;A</option>
             <option>Treasury transformation</option>
             <option>PMO &amp; change leadership</option>
+            <option>Data governance</option>
             <option>Something else</option>
           </select>
         </div>
